@@ -1,8 +1,3 @@
-# Robin, Philipp und Maura wünschen sich Mitmachradio
+# Balblacar für ÖPNV
 
-Auf den täglichen Weg nach Gummersbach ärgern sich die drei über die Musik, welche auf den sowieso wenigen empfangbaren Sendern abgespielt wird. Jeden Morgen wiederholen sich gefühlt dieselben 20 Lieder. Philipp möchte lieber ein bisschen Metall hören und Robin ist ein großer Schlager-Fan. Beides nicht unbedingt die Musikrichtungen, die den Mainstream des Radios ansprechen. Maura hat schon versucht sich über die Telefonhotline einen Song zu wünschen, aber keinen Erfolg gehabt. Die Drei fänden es super, wenn es eine schnelle und unkomplizierte Möglichkeit gäbe, das Programm mitzubestimmen. Der Sender soll die Hörer aktiver einbeziehen und auch auf eher speziellere Wünsche eingehen.
-
-
-* Warnung beim Autofahren (Sie bewegen sich zu schnell!)
-* Superlike-Prinzip/ Bezahlen
-* 6 Stimmen pro Stunde
+Studenten haben die Möglichkeit, in ihrem Verkehrsgebiet unter der Woche ab 18 Uhr oder ganztägig am Wochenende eine weitere Person kostenlos mit Bus und Bahn fahren zu lassen. Viele Personen kaufen ein Tages- oder Gruppenticket und verwenden dieses nicht die gesamte Zeit oder mit der maximalen Personenanzahl. Hier möchten wir eine innovative Möglichkeit bieten, diese ungenutzten Ressourcen sinnvoll zu vermitteln: Personen, die auf der Suche nach einem Ticket sind, können mithilfe der Softwarelösung nach freien Ticketplätzen suchen. Der Ticketinhaber muss dieses nicht nur aus reiner Nächstenliebe tun, sondern kann auch Geld dafür verlangen( -> unter dem eigentlichen Preis der Bahn). 
