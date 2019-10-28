@@ -1,3 +1,3 @@
-# Balblacar für ÖPNV
+# Blablacar für ÖPNV
 
 Studenten haben die Möglichkeit, in ihrem Verkehrsgebiet unter der Woche ab 18 Uhr oder ganztägig am Wochenende eine weitere Person kostenlos mit Bus und Bahn fahren zu lassen. Viele Personen kaufen ein Tages- oder Gruppenticket und verwenden dieses nicht die gesamte Zeit oder mit der maximalen Personenanzahl. Hier möchten wir eine innovative Möglichkeit bieten, diese ungenutzten Ressourcen sinnvoll zu vermitteln: Personen, die auf der Suche nach einem Ticket sind, können mithilfe der Softwarelösung nach freien Ticketplätzen suchen. Der Ticketinhaber muss dieses nicht nur aus reiner Nächstenliebe tun, sondern kann auch Geld dafür verlangen (-> unter dem eigentlichen Preis der Bahn). 
