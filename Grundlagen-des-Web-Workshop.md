@@ -1,4 +1,4 @@
 Autoren:
 * Robin Ortlepp (11132166) [Lernplan](https://github.com/Ro-oR/Projekt-Waesche-Weinandy-Ortlepp/blob/master/ortlepp/RO_Lernplan.xlsx)
 * Philipp Wäsche (11132908)
-* Maura Weinandy (11133458)[Lernplan](https://github.com/Ro-oR/Projekt-Waesche-Weinandy-Ortlepp/blob/master/weinandy/Lernplan.xlsx)
+* Maura Weinandy (11133458) [Lernplan](https://github.com/Ro-oR/Projekt-Waesche-Weinandy-Ortlepp/blob/master/weinandy/Lernplan.xlsx)
