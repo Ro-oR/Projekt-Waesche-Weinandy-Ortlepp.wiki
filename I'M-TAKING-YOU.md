@@ -1,0 +1,3 @@
+![LOGO ITY](https://github.com/Ro-oR/Projekt-Waesche-Weinandy-Ortlepp/blob/master/ITY%20Logo.png)
+
+I'm Taking You will den Personennahverkehr revolutionieren. 
