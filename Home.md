@@ -1,1 +1,1 @@
-Welcome to the Projekt-Waesche-Weinandy-Ortlepp wiki!
+Grundlagen des Web - Workshop
