@@ -50,7 +50,7 @@ _Die Bezeichnung „Representational State Transfer“ soll den Übergang vom ak
 ## REST-Tabellen
 ### Nutzer: 
 
-| URI           | METHODE       |SEMANKTIK                         | HTTP STATUSCODES        |
+| URI           | METHODE       |SEMANTIK                         | HTTP STATUSCODES        |
 | ------------- | ------------- |-------------                     |-------------            |
 |/User          | GET           | Informationen von allen Nutzern  |200, 400, 404, 500       |
 |/User/{id}     | GET           | Informationen eines best. Nutzers| 200, 400, 404, 500      |
@@ -60,7 +60,7 @@ _Die Bezeichnung „Representational State Transfer“ soll den Übergang vom ak
 
 ### Ticket: 
 
-| URI           | METHODE       |SEMANKTIK                         | HTTP STATUSCODES        |
+| URI           | METHODE       |SEMANTIK                         | HTTP STATUSCODES        |
 | ------------- | ------------- |-------------                     |-------------            |
 |/Ticket        | GET           | Informationen von allen Tickets  |200, 400, 404, 500       |
 |/Ticket/{id}   | GET           | Informationen eines best. Tickets| 200, 400, 404, 500      |
@@ -70,7 +70,7 @@ _Die Bezeichnung „Representational State Transfer“ soll den Übergang vom ak
 
 ### Kontakt:
 
-| URI           | METHODE       |SEMANKTIK                          | HTTP STATUSCODES        |
+| URI           | METHODE       |SEMANTIK                          | HTTP STATUSCODES        |
 | ------------- | ------------- |-------------                      |-------------            |
 |/Ticket        | GET           | Informationen von allen Kontakten |200, 400, 404, 500       |
 |/Ticket/{id}   | GET           | Informationen eines best. Kontakts| 200, 400, 404, 500      |
@@ -80,7 +80,7 @@ _Die Bezeichnung „Representational State Transfer“ soll den Übergang vom ak
 
 ### Fahrplan:
 
-| URI            | METHODE       |SEMANKTIK                          | HTTP STATUSCODES        |
+| URI            | METHODE       |SEMANTIK                          | HTTP STATUSCODES        |
 | -------------  | ------------- |-------------                      |-------------            |
 |/Ttimetable     | GET           | Informationen zu allen Fahrplänen |200, 400, 404, 500       |
 |/Timetable/{id} | GET           | Informationen einem best. Fahrplan| 200, 400, 404, 500      |
