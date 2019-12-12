@@ -25,12 +25,13 @@ _Die Bezeichnung „Representational State Transfer“ soll den Übergang vom ak
   - Angebot
 - Mitfahrer
   - Suche
-
+![](https://github.com/Ro-oR/Projekt-Waesche-Weinandy-Ortlepp/blob/master/I'm%20Taking%20You/Content/User.jpeg)
 2. Ticket _(Übergabe oder Mitfahrticket)_
 - Ticket-ID
 - Besitzer
 - Art des Tickets (Besonderheiten)
 - Preis
+![](https://github.com/Ro-oR/Projekt-Waesche-Weinandy-Ortlepp/blob/master/I'm%20Taking%20You/Content/Ticket.jpeg)
 
 _Noch nicht ausgearbeitet_
 3. Kontakt _(Schnittstelle zwischen zwei Nutzern - ergibt sich aus Art des Tickets)_
@@ -77,9 +78,8 @@ _Noch nicht ausgearbeitet_
 | -------------  | ------------- |-------------                      |-------------            |
 |/Ttimetable     | GET           | Informationen zu allen Fahrplänen | 200,  404, 500       |
 |/Timetable/{id} | GET           | Informationen einem best. Fahrplan| 200, 404, 500      |
-|/Timtable       | POST          | Fügt neuen Fahrplan hinzu         | 200, 201, 500       |
-|/Timetable/{id} | PUT           | Aktualisiert die Fahrplandaten    | 200,  404, 500 |
-|/Timetable/{id} | DELETE        | Entfernt einen Fahrplan           | 200,  500       |
+
+Beim Fahrplan ist nur das Lesen der Daten verfügbar. Es können keine Daten geändert/erstellt/gelöscht werden. 
 
 ## HTTP Statuscodes
 Die Antwort eines Webservices, der nach den REST Prinzipien gestaltet ist, beinhaltet immer mindestens einen HTTP Statuscode. Die beschriebenen Codes sind aktuell noch nicht implementiert, aber so soll es wahrscheinlich am Ende sein. Im Moment ergibt alles != 200 einen Fehler. Dennoch werden alle vorläufig in der Tabelle erwähnten Codes beschrieben: 
@@ -88,7 +88,7 @@ Die Antwort eines Webservices, der nach den REST Prinzipien gestaltet ist, beinh
 |Code |Bezeichnung           | Erklärung                                           |
 | --- | -----------          |-------------                                        |
 |200  | OK                   | Erfolgreiche Anfrage.                               | 
-|200  |CREATED               | Eine neue Ressource wurde erschaffen.               | 
+|201   |CREATED               | Eine neue Ressource wurde erschaffen.               | 
 |404  |NOT FOUND             | Angeforderten Daten auf dem Server nicht gefunden.  | 
 |500  |INTERNAL SERVER ERROR | Unerwarteter Serverfehler.                          |    
 
