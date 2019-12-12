@@ -89,7 +89,7 @@ _Noch nicht ausgearbeitet_
 |/Ttimetable     | GET           | Informationen zu allen Fahrplänen | 200,  404, 500       |
 |/Timetable/{id} | GET           | Informationen einem best. Fahrplan| 200, 404, 500      |
 
-Beim Fahrplan ist nur das Lesen der Daten verfügbar. Es können keine Daten geändert/erstellt/gelöscht werden. Bei der Anfrage an die externe Schnittstelle werden, **Query-Parameter** genutzt, um die angefragten Daten zu erhalten. Die Rückgabe erfolgt in JSON Format.
+Beim Fahrplan ist nur das Lesen der Daten verfügbar. Es können keine Daten geändert/erstellt/ gelöscht werden. Bei der Anfrage an die externe Schnittstelle werden, **Query-Parameter** genutzt, um die angefragten Daten zu erhalten. Die Rückgabe erfolgt in JSON Format.
 
 ## HTTP Statuscodes
 Die Antwort eines Webservices, der nach den REST Prinzipien gestaltet ist, beinhaltet immer mindestens einen HTTP Statuscode. Die beschriebenen Codes sind aktuell noch nicht implementiert, aber so soll es wahrscheinlich am Ende sein. Im Moment ergibt alles != 200 einen Fehler. Dennoch werden alle vorläufig in der Tabelle erwähnten Codes beschrieben: 
