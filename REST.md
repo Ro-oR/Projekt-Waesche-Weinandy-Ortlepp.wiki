@@ -101,6 +101,15 @@ Die Antwort eines Webservices, der nach den REST Prinzipien gestaltet ist, beinh
 
 
 
+Primärressourcen: offensichtlich zu modellierende Entitäten einer Domäne (Ressourcen auf oberer Ebene)
+- Art der Implementierung nicht erkennbar (technische Freiheit) -> Ressourcen aus Sicht der Anwendung definieren
+
+Subressourcen: Teile anderer Ressourcen (Ressourcen auf tieferer Ebene)
+- Entscheidung ob ein Element einer Entität als eigene (Sub-)Ressource modelliert oder in die Repräsentation der Ressource integriert wird
+
+Listenressourcen: Listen von Primärressource als weitere Ressourcen modellieren 
+- Reaktion auf GET, neue Elemente über POST 
+
 Resourcentabelle 
 
 |         |Primaryressoucen       | Subressourcen                     |Listenressourcen|Pfadparameter| Queryparameter |
