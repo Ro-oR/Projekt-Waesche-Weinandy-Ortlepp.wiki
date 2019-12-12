@@ -17,3 +17,4 @@ Suche nach anderen API's
 | --- | --- |
 | Test des http requests der DB API | Bestanden |
 | Überprüfung des von GET zurückgegebenen Dateiformat | Bestanden |
+| Überprüfung der Fahrpläne der API | steht noch aus |
