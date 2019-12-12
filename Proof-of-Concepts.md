@@ -8,7 +8,9 @@
 ## Exit Kriterien:
 Sowohl die Fahrpläne als auch die IDs der Bahnhöfe werden heruntergeladen und gespeichert
 ## Fallback:
-Suche nach anderen API's
+
+Eventuell Suche nach anderen API's
+(Zu Testzwecken: Fahrplan ausdenken)
 ***
 
 
