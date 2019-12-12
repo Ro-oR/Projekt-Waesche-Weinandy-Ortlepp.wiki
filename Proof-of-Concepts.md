@@ -9,8 +9,8 @@
 Sowohl die Fahrpläne als auch die IDs der Bahnhöfe werden heruntergeladen und gespeichert
 ## Fallback:
 
-Eventuell Suche nach anderen API's
-(Zu Testzwecken: Fahrplan ausdenken)
+*Eventuell Suche nach anderen API's
+*(Zu Testzwecken: Fahrplan ausdenken)
 ***
 
 
