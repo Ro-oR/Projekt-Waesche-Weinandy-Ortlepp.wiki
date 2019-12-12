@@ -1,0 +1,17 @@
+# Deutsche Bahn
+
+## Beschreibung:
+Über die API der Deutschen Bahn werden die IDs der einzelnen Bahnhöfe und Haltestellen sowie der Fahrplan abgerufen und bereitgestellt zur Weiterverarbeitung.
+## Fail Kriterien:
+* Es werden keine Fahrpläne heruntergeladen
+* Es werden keine IDs heruntergeladen
+## Exit Kriterien:
+Sowohl die Fahrpläne als auch die IDs der Bahnhöfe werden heruntergeladen und gespeichert
+## Fallback:
+Suche nach anderen API's
+***
+
+
+# Testprotokoll
+Protokoll
+Test des http requests der DB API	                        Bestanden
