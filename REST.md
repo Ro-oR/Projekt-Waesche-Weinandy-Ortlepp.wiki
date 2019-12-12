@@ -25,28 +25,38 @@ _Die Bezeichnung „Representational State Transfer“ soll den Übergang vom ak
   - Angebot
 - Mitfahrer
   - Suche
+
+Datenstruktur:
+
 ![](https://github.com/Ro-oR/Projekt-Waesche-Weinandy-Ortlepp/blob/master/I'm%20Taking%20You/Content/User.jpeg)
+
 2. Ticket _(Übergabe oder Mitfahrticket)_
 - Ticket-ID
 - Besitzer
 - Art des Tickets (Besonderheiten)
 - Preis
+
+Datenstruktur:
+
 ![](https://github.com/Ro-oR/Projekt-Waesche-Weinandy-Ortlepp/blob/master/I'm%20Taking%20You/Content/Ticket.jpeg)
 
-_Noch nicht ausgearbeitet_
-3. Kontakt _(Schnittstelle zwischen zwei Nutzern - ergibt sich aus Art des Tickets)_
-- Kontakt-ID
-- Nutzer1 (Ticketinhaber)
-- Nutzer2 (Mitfahrer)
-- Übergabe oder Mitnahme
-
-4. Fahrplan _(API zur Deutschen Bahn)_
+3. Fahrplan _(API zur Deutschen Bahn)_
 - Fahrplan-ID
 - Starthaltestelle
 - Endhaltestelle
 - Datum
 - Uhrzeit
 - Bahnhofdaten 
+
+_Noch nicht ausgearbeitet_
+
+4. Kontakt _(Schnittstelle zwischen zwei Nutzern - ergibt sich aus Art des Tickets)_
+- Kontakt-ID
+- Nutzer1 (Ticketinhaber)
+- Nutzer2 (Mitfahrer)
+- Übergabe oder Mitnahme
+
+
 
 
 ## REST-Tabellen
@@ -71,7 +81,7 @@ _Noch nicht ausgearbeitet_
 |/Ticket/{id}   | DELETE        | Entfernt ein Ticket              | 200,404, 500       |
 
 
-
+## Externer API
 ### Fahrplan:
 
 | URI            | METHODE       |SEMANTIK                          | HTTP STATUSCODES        |
@@ -79,7 +89,7 @@ _Noch nicht ausgearbeitet_
 |/Ttimetable     | GET           | Informationen zu allen Fahrplänen | 200,  404, 500       |
 |/Timetable/{id} | GET           | Informationen einem best. Fahrplan| 200, 404, 500      |
 
-Beim Fahrplan ist nur das Lesen der Daten verfügbar. Es können keine Daten geändert/erstellt/gelöscht werden. 
+Beim Fahrplan ist nur das Lesen der Daten verfügbar. Es können keine Daten geändert/erstellt/gelöscht werden. Bei der Anfrage an die externe Schnittstelle werden, **Query-Parameter** genutzt, um die angefragten Daten zu erhalten. Die Rückgabe erfolgt in JSON Format.
 
 ## HTTP Statuscodes
 Die Antwort eines Webservices, der nach den REST Prinzipien gestaltet ist, beinhaltet immer mindestens einen HTTP Statuscode. Die beschriebenen Codes sind aktuell noch nicht implementiert, aber so soll es wahrscheinlich am Ende sein. Im Moment ergibt alles != 200 einen Fehler. Dennoch werden alle vorläufig in der Tabelle erwähnten Codes beschrieben: 
@@ -88,7 +98,7 @@ Die Antwort eines Webservices, der nach den REST Prinzipien gestaltet ist, beinh
 |Code |Bezeichnung           | Erklärung                                           |
 | --- | -----------          |-------------                                        |
 |200  | OK                   | Erfolgreiche Anfrage.                               | 
-|201   |CREATED               | Eine neue Ressource wurde erschaffen.               | 
+|201  |CREATED               | Eine neue Ressource wurde erschaffen.               | 
 |404  |NOT FOUND             | Angeforderten Daten auf dem Server nicht gefunden.  | 
 |500  |INTERNAL SERVER ERROR | Unerwarteter Serverfehler.                          |    
 
@@ -109,4 +119,9 @@ Listenressourcen: Listen von Primärressource als weitere Ressourcen modellieren
 |         |Primaryressoucen       | Subressourcen                     |Listenressourcen|Pfadparameter| Queryparameter |
 | ------- | -------------         |-------------                      |-------------   |-------------|-------------   |
 |Nutzer   |user/user{id}          | ticket/ticket{id}                 | /user/         |user{id}     |                |
-|Ticket   |ticket/ticket{id}      |                                   | /ticket/       |ticket{id}   |                |
+|Ticket   |ticket/ticket{id}      | user/user{id}                     | /ticket/       |ticket{id}   |                |
+
+
+## Synchronität vs. Asynchronität
+Die Ausführung unserer Anwendung läuft synchron an. Zum einem in der Handhabung der APIs, da diese schnell genug antworten und die beiden aufeinander aufbauen. Zum anderen auch im eigentlichen Ablauf, da die Asynchronität uns hier vor neue Probleme stellen würde, die nicht notwendig sind. 
+Die spätere Systembenachrichtigung ist noch offen und müsste eigentlich asynchron programmiert wird. Ein erster Lösungsansatz wäre hier  Cloud 2 Device / Push Notification zu implementieren. 
