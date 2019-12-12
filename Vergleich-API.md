@@ -1,3 +1,6 @@
+### Einbindung eines externe Webservices 
+_Ein externer Webservice ist definiert als zusätzliche Web-Anwendung, die innerhalb einer Hauptanwendung genutzt wird. Verglichen werden die APIs verschiedener Verkehrsbetriebe._
+
 | Fahrplan API | Deutsche Bahn | KVB | VRS |
 | ---: | :---: | :---: | :---: |
 | Kosten | kostenlos | kostenlos | kostenlos |
