@@ -86,13 +86,24 @@
 |/Timetable/{id} | PUT           | Aktualisiert die Fahrplandaten    | 200, 204, 404, 409, 500 |
 |/Timetable/{id} | DELETE        | Entfernt einen Fahrplan           | 200,404, 405, 500       |
 
+## HTTP Statuscodes
+Die Antwort eines Webservices, der nach dem REST Prinzipien gestaltet ist, beinhaltet immer mindestens einen HTTP Statuscode. Die benutzten Codes erklären sich folgendermaßen: 
+### Erfolg: 2xx
+
+|Code |Bezeichnung  | Erklärung                     |
+| --- | ----------- |-------------                      |
+|200  | OK          | Erfolgreiche Anfrage. Die Antwort erhö            | 
+|201  |CREATED      | Informationen einem best. Fahrplan| 
+|204  |NO CONTENT   | user/user{id}                     |    
+
+
+
 
 Resourcentabelle 
 
-|            | Primaryressoucen     | Subressourcen                    | Listenressourcen      | Pfadparameter | Queryparameter |
-| -------------  | ------------- |-------------                      |-------------            |------------- |------------- |
-|/Ttimetable     | GET           | Informationen zu allen Fahrplänen |200, 400, 404, 500       | | |
-|/Timetable/{id} | GET           | Informationen einem best. Fahrplan| 200, 400, 404, 500      | | |
-|/Timtable       | POST          | Fügt neuen Fahrplan hinzu         | 200, 201, 400,500       | |  |   |
-|/Timetable/{id} | PUT           | Aktualisiert die Fahrplandaten    | 200, 204, 404, 409, 500 |
-|/Timetable/{id} | DELETE        | Entfernt einen Fahrplan           | 200,404, 405, 500       |
+|         |Primaryressoucen       | Subressourcen                     |Listenressourcen|Pfadparameter| Queryparameter |
+| ------- | -------------         |-------------                      |-------------   |-------------|-------------   |
+|Nutzer   |user/user{id}          | ticket/ticket{id}                 | /user/         |user{id}     |                |
+|Ticket   |ticket/ticket{id}      | Informationen einem best. Fahrplan| /ticket/       |ticket{id}   |                |
+|Kontakt  |contact/contact{id}    | user/user{id}                     | /contact/      |contact{id}  |                |   
+|Fahrplan |timetable/timetable{id}| Aktualisiert die Fahrplandajten   | /cars/         |timetable{id}|                |
