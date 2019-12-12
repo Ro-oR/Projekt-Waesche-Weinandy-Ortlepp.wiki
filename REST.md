@@ -46,7 +46,7 @@ Datenstruktur:
 - Endhaltestelle
 - Datum
 - Uhrzeit
-- Bahnhofdaten 
+- Bahnhofdaten (weitere API)
 
 _Noch nicht ausgearbeitet_
 
@@ -57,7 +57,30 @@ _Noch nicht ausgearbeitet_
 - Übergabe oder Mitnahme
 
 
+### Ressourcentabelle 
 
+Primärressourcen: offensichtlich zu modellierende Entitäten einer Domäne (Ressourcen auf oberer Ebene)
+- Art der Implementierung nicht erkennbar (technische Freiheit) -> Ressourcen aus Sicht der Anwendung definieren
+
+Subressourcen: Teile anderer Ressourcen (Ressourcen auf tieferer Ebene)
+- Entscheidung ob ein Element einer Entität als eigene (Sub-)Ressource modelliert oder in die Repräsentation der Ressource integriert wird
+
+Listenressourcen: Listen von Primärressource als weitere Ressourcen modellieren 
+- Reaktion auf GET, neue Elemente über POST 
+
+|         |Primaryressoucen       | Subressourcen                     |Listenressourcen|
+| ------- | -------------         |-------------                      |-------------   |
+|Nutzer   |user/user{id}          | ticket/ticket{id}                 | /user/         |
+|Ticket   |ticket/ticket{id}      | user/user{id}                     | /ticket/       |
+
+### Pfad- & Queryparameter zur API
+**Fahrplan:** <br>
+Pfad: timetables/v1/plan/ <br>
+Query: timetables/v1/plan/{bahnhofsID}/{datum}/{stunde} 
+
+**Bahnhof:** <br>
+Pfad: stada/v2/stations <br>
+Query: stada/v2/stations?searchstring={suchstring}
 
 ## REST-Tabellen
 ### Nutzer: 
@@ -81,7 +104,7 @@ _Noch nicht ausgearbeitet_
 |/Ticket/{id}   | DELETE        | Entfernt ein Ticket              | 200,404, 500       |
 
 
-## Externer API
+## Externe API
 ### Fahrplan:
 
 | URI            | METHODE       |SEMANTIK                          | HTTP STATUSCODES        |
@@ -101,25 +124,6 @@ Die Antwort eines Webservices, der nach den REST Prinzipien gestaltet ist, beinh
 |201  |CREATED               | Eine neue Ressource wurde erschaffen.               | 
 |404  |NOT FOUND             | Angeforderten Daten auf dem Server nicht gefunden.  | 
 |500  |INTERNAL SERVER ERROR | Unerwarteter Serverfehler.                          |    
-
-
-### Ressourcentabelle 
-
-
-Primärressourcen: offensichtlich zu modellierende Entitäten einer Domäne (Ressourcen auf oberer Ebene)
-- Art der Implementierung nicht erkennbar (technische Freiheit) -> Ressourcen aus Sicht der Anwendung definieren
-
-Subressourcen: Teile anderer Ressourcen (Ressourcen auf tieferer Ebene)
-- Entscheidung ob ein Element einer Entität als eigene (Sub-)Ressource modelliert oder in die Repräsentation der Ressource integriert wird
-
-Listenressourcen: Listen von Primärressource als weitere Ressourcen modellieren 
-- Reaktion auf GET, neue Elemente über POST 
-
-
-|         |Primaryressoucen       | Subressourcen                     |Listenressourcen|Pfadparameter| Queryparameter |
-| ------- | -------------         |-------------                      |-------------   |-------------|-------------   |
-|Nutzer   |user/user{id}          | ticket/ticket{id}                 | /user/         |user{id}     |                |
-|Ticket   |ticket/ticket{id}      | user/user{id}                     | /ticket/       |ticket{id}   |                |
 
 
 ## Synchronität vs. Asynchronität
