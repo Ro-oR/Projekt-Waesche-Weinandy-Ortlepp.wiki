@@ -32,6 +32,7 @@ _Die Bezeichnung „Representational State Transfer“ soll den Übergang vom ak
 - Art des Tickets (Besonderheiten)
 - Preis
 
+_Noch nicht ausgearbeitet_
 3. Kontakt _(Schnittstelle zwischen zwei Nutzern - ergibt sich aus Art des Tickets)_
 - Kontakt-ID
 - Nutzer1 (Ticketinhaber)
@@ -50,53 +51,46 @@ _Die Bezeichnung „Representational State Transfer“ soll den Übergang vom ak
 ## REST-Tabellen
 ### Nutzer: 
 
-| URI           | METHODE       |SEMANTIK                         | HTTP STATUSCODES        |
+| URI           | METHODE       |SEMANTIK                          | HTTP STATUSCODES        |
 | ------------- | ------------- |-------------                     |-------------            |
-|/User          | GET           | Informationen von allen Nutzern  |200, 400, 404, 500       |
-|/User/{id}     | GET           | Informationen eines best. Nutzers| 200, 400, 404, 500      |
-|/User          | POST          | Fügt neuen Nutzer hinzu          | 200, 201, 400,500       |
-|/User/{id}     | PUT           | Aktualisiert die Nutzerdaten     | 200, 204, 404, 409, 500 |
-|/User/{id}     | DELETE        | Entfernt einen Nutzer            | 200,404, 405, 500       |
+|/User          | GET           | Informationen von allen Nutzern  | 200,404, 500       |
+|/User/{id}     | GET           | Informationen eines best. Nutzers| 200, 404, 500      |
+|/User          | POST          | Fügt neuen Nutzer hinzu          | 200, 201, 500       |
+|/User/{id}     | PUT           | Aktualisiert die Nutzerdaten     | 200,  500 |
+|/User/{id}     | DELETE        | Entfernt einen Nutzer            | 200,404,  500       |
 
 ### Ticket: 
 
-| URI           | METHODE       |SEMANTIK                         | HTTP STATUSCODES        |
-| ------------- | ------------- |-------------                     |-------------            |
-|/Ticket        | GET           | Informationen von allen Tickets  |200, 400, 404, 500       |
-|/Ticket/{id}   | GET           | Informationen eines best. Tickets| 200, 400, 404, 500      |
-|/Ticket        | POST          | Fügt neues Ticket hinzu          | 200, 201, 400,500       |
-|/Ticket/{id}   | PUT           | Aktualisiert die Ticketdaten     | 200, 204, 404, 409, 500 |
-|/Ticket/{id}   | DELETE        | Entfernt ein Ticket              | 200,404, 405, 500       |
-
-### Kontakt:
-
 | URI           | METHODE       |SEMANTIK                          | HTTP STATUSCODES        |
-| ------------- | ------------- |-------------                      |-------------            |
-|/Ticket        | GET           | Informationen von allen Kontakten |200, 400, 404, 500       |
-|/Ticket/{id}   | GET           | Informationen eines best. Kontakts| 200, 400, 404, 500      |
-|/Ticket        | POST          | Fügt neuen Kontakt hinzu          | 200, 201, 400,500       |
-|/Ticket/{id}   | PUT           | Aktualisiert die Kontaktdaten     | 200, 204, 404, 409, 500 |
-|/Ticket/{id}   | DELETE        | Entfernt einen Kontakt            | 200,404, 405, 500       |
+| ------------- | ------------- |-------------                     |-------------            |
+|/Ticket        | GET           | Informationen von allen Tickets  | 200, 404, 500       |
+|/Ticket/{id}   | GET           | Informationen eines best. Tickets| 200, 404, 500      |
+|/Ticket        | POST          | Fügt neues Ticket hinzu          | 200, 201, 500       |
+|/Ticket/{id}   | PUT           | Aktualisiert die Ticketdaten     | 200, 404,  500 |
+|/Ticket/{id}   | DELETE        | Entfernt ein Ticket              | 200,404, 500       |
+
+
 
 ### Fahrplan:
 
 | URI            | METHODE       |SEMANTIK                          | HTTP STATUSCODES        |
 | -------------  | ------------- |-------------                      |-------------            |
-|/Ttimetable     | GET           | Informationen zu allen Fahrplänen |200, 400, 404, 500       |
-|/Timetable/{id} | GET           | Informationen einem best. Fahrplan| 200, 400, 404, 500      |
-|/Timtable       | POST          | Fügt neuen Fahrplan hinzu         | 200, 201, 400,500       |
-|/Timetable/{id} | PUT           | Aktualisiert die Fahrplandaten    | 200, 204, 404, 409, 500 |
-|/Timetable/{id} | DELETE        | Entfernt einen Fahrplan           | 200,404, 405, 500       |
+|/Ttimetable     | GET           | Informationen zu allen Fahrplänen | 200,  404, 500       |
+|/Timetable/{id} | GET           | Informationen einem best. Fahrplan| 200, 404, 500      |
+|/Timtable       | POST          | Fügt neuen Fahrplan hinzu         | 200, 201, 500       |
+|/Timetable/{id} | PUT           | Aktualisiert die Fahrplandaten    | 200,  404, 500 |
+|/Timetable/{id} | DELETE        | Entfernt einen Fahrplan           | 200,  500       |
 
 ## HTTP Statuscodes
-Die Antwort eines Webservices, der nach den REST Prinzipien gestaltet ist, beinhaltet immer mindestens einen HTTP Statuscode. Die benutzten Codes erklären sich folgendermaßen: 
-### Erfolg: 2xx
+Die Antwort eines Webservices, der nach den REST Prinzipien gestaltet ist, beinhaltet immer mindestens einen HTTP Statuscode. Die beschriebenen Codes sind aktuell noch nicht implementiert, aber so soll es wahrscheinlich am Ende sein. Im Moment ergibt alles != 200 einen Fehler. Dennoch werden alle vorläufig in der Tabelle erwähnten Codes beschrieben: 
 
-|Code |Bezeichnung  | Erklärung                     |
-| --- | ----------- |-------------                      |
-|200  | OK          | Erfolgreiche Anfrage. Die Antwort erhö            | 
-|201  |CREATED      | Informationen einem best. Fahrplan| 
-|204  |NO CONTENT   | user/user{id}                     |    
+
+|Code |Bezeichnung           | Erklärung                                           |
+| --- | -----------          |-------------                                        |
+|200  | OK                   | Erfolgreiche Anfrage.                               | 
+|200  |CREATED               | Eine neue Ressource wurde erschaffen.               | 
+|404  |NOT FOUND             | Angeforderten Daten auf dem Server nicht gefunden.  | 
+|500  |INTERNAL SERVER ERROR | Unerwarteter Serverfehler.                          |    
 
 
 
@@ -110,11 +104,9 @@ Subressourcen: Teile anderer Ressourcen (Ressourcen auf tieferer Ebene)
 Listenressourcen: Listen von Primärressource als weitere Ressourcen modellieren 
 - Reaktion auf GET, neue Elemente über POST 
 
-Resourcentabelle 
+### Ressourcentabelle 
 
 |         |Primaryressoucen       | Subressourcen                     |Listenressourcen|Pfadparameter| Queryparameter |
 | ------- | -------------         |-------------                      |-------------   |-------------|-------------   |
 |Nutzer   |user/user{id}          | ticket/ticket{id}                 | /user/         |user{id}     |                |
-|Ticket   |ticket/ticket{id}      | Informationen einem best. Fahrplan| /ticket/       |ticket{id}   |                |
-|Kontakt  |contact/contact{id}    | user/user{id}                     | /contact/      |contact{id}  |                |   
-|Fahrplan |timetable/timetable{id}| Aktualisiert die Fahrplandajten   | /cars/         |timetable{id}|                |
+|Ticket   |ticket/ticket{id}      |                                   | /ticket/       |ticket{id}   |                |
