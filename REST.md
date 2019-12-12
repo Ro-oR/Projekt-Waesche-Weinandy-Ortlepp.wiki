@@ -93,6 +93,7 @@ Die Antwort eines Webservices, der nach den REST Prinzipien gestaltet ist, beinh
 |500  |INTERNAL SERVER ERROR | Unerwarteter Serverfehler.                          |    
 
 
+### Ressourcentabelle 
 
 
 Primärressourcen: offensichtlich zu modellierende Entitäten einer Domäne (Ressourcen auf oberer Ebene)
@@ -104,7 +105,6 @@ Subressourcen: Teile anderer Ressourcen (Ressourcen auf tieferer Ebene)
 Listenressourcen: Listen von Primärressource als weitere Ressourcen modellieren 
 - Reaktion auf GET, neue Elemente über POST 
 
-### Ressourcentabelle 
 
 |         |Primaryressoucen       | Subressourcen                     |Listenressourcen|Pfadparameter| Queryparameter |
 | ------- | -------------         |-------------                      |-------------   |-------------|-------------   |
