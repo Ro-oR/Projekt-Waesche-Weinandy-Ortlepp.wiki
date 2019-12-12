@@ -13,5 +13,7 @@ Suche nach anderen API's
 
 
 # Testprotokoll
-Protokoll
-Test des http requests der DB API	                        Bestanden
+| Protokoll | |
+| --- | --- |
+| Test des http requests der DB API | Bestanden |
+| Überprüfung des von GET zurückgegebenen Dateiformat | Bestanden |
