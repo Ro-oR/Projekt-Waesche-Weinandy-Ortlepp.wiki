@@ -1,6 +1,6 @@
 # Representational State Transfer (REST)
 
-* Was ist das? Programmierparadigma für verteilte Systeme (Web Services)
+* Was ist das? Programmierparadigma für verteilte Systeme (Web Services) -> Abstraktion der Struktur und des Verhaltens des WWW
 
 * Wozu brauch man dies? Architekturstil abbilden, der die Anforderungen des World Wide Web darstellt
 
@@ -11,6 +11,8 @@
   * **3. Zustandslosigkeit:** Jeder Schritt eines Dialoges wird nicht auf dem Server gespeichert (Informationen werden erneut gesendet)und ist somit unabhängig von den anderen sein
   * **4. Allgemeingültige Operationen:** Für alle Ressourcen wird ein gleichermaßen gültiger Satz von Operationen definiert: CREATE (erschaffen), READ (lesen), UPDATE (ändern) und DELETE (löschen) -> CRUD-Operationen. 
   * **5. Hypermedia:** Verlinkung von einer Ressourcen auf andere Ressourcen
+
+_Die Bezeichnung „Representational State Transfer“ soll den Übergang vom aktuellen Zustand zum nächsten Zustand (state) einer Applikation verbildlichen. Dieser Zustandsübergang erfolgt durch den Transfer der Daten, die den nächsten Zustand repräsentieren_
 
 
 
@@ -87,7 +89,7 @@
 |/Timetable/{id} | DELETE        | Entfernt einen Fahrplan           | 200,404, 405, 500       |
 
 ## HTTP Statuscodes
-Die Antwort eines Webservices, der nach dem REST Prinzipien gestaltet ist, beinhaltet immer mindestens einen HTTP Statuscode. Die benutzten Codes erklären sich folgendermaßen: 
+Die Antwort eines Webservices, der nach den REST Prinzipien gestaltet ist, beinhaltet immer mindestens einen HTTP Statuscode. Die benutzten Codes erklären sich folgendermaßen: 
 ### Erfolg: 2xx
 
 |Code |Bezeichnung  | Erklärung                     |
