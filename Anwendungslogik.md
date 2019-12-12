@@ -13,6 +13,7 @@ Erklärung:
 - Ticketinhaber bieten Tickets an -> Plätze (über Fahrstrecke) oder das gesamte Ticket (Fahrschein) _(Studententicket und Gruppenticket funktionieren prinzipiell gleich)_
 
 Beispiel: Suche über Fahrstrecke
+
 Nutzer A bietet Sonntagsabends um 18:00 eine Fahrt von Bonn HBF nach Köln HBF an. Nutzer B sucht die gleiche Fahrstrecke zu einer ähnlichen Zeit. Beide Nutzer erhalten eine Nachricht, dass ein Reisepartner gefunden wurde und können miteinander in Kontakt treten. 
 
 ### Schnittstellen
@@ -22,7 +23,7 @@ Nutzer A bietet Sonntagsabends um 18:00 eine Fahrt von Bonn HBF nach Köln HBF a
 2. Deutsche Bahnschnittstelle: Realisiert die Suche nach gemeinsamen Fahrstrecken. 
     - [Alternative APIs](https://github.com/Ro-oR/Projekt-Waesche-Weinandy-Ortlepp/wiki/Vergleich-API) & [Proof of Concept (PoC)](https://github.com/Ro-oR/Projekt-Waesche-Weinandy-Ortlepp/wiki/Proof-of-Concepts)
 
-3. Message-Schnittstelle (z.B. zu WhatsApp/Telegramm): vereinfacht das miteinander in Kontakt treten _(noch nicht ausgereift) _
+3. Message-Schnittstelle (z.B. zu WhatsApp/Telegramm): vereinfacht das miteinander in Kontakt treten _(noch nicht ausgereift)_
 
 4. Systembenachrichtigungschnittstelle: Lösung mittels Cloud 2 Device / Push Notification Service _(noch nicht ausgereift)_
 
