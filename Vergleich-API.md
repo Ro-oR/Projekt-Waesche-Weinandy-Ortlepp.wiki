@@ -7,5 +7,4 @@
 | Kompatibilität | JSON/XML | JSON/CSV | GTFS/TRIAS/ASS |
 | Einschränkungen des<br/>Datenschutzes | geltendes<br/>deutsches<br/>Datenschutzrecht | geltendes<br/>deutsches<br/>Datenschutzrecht | geltendes<br/>deutsches<br/>Datenschutzrecht |
 
-Wir haben uns für die API der DB entschieden, da sie als einzige unlimitierte Anfragen erlaubt.
-Der Nachteil ist der aktuell nicht mögliche Regionalverkehr. Dieser soll aber demnächst ebenfalls implementiert werden
+Wir haben uns für die API der DB entschieden, da sie als einzige unlimitierte Anfragen erlaubt und das JSON Format unterstützt.
