@@ -2,14 +2,14 @@
 
 | Aufgabe                       | Philipp    |Robin  |  Maura  |
 | -------------                 | ---------- |-------|-----    |
-|Überarbeitung Rest-Modell      | 10%        | 40%   | 50%     |
-|Usecase erarbeiten             | 40%        | 20%   | 40%     | 
-|Implementierung                | 90%        | 5%    | 5%      | 
-|Deployment und Testen          | 5%         | 90%   | 5%      | 
-|Fazit/Feedback                 | 5%         | 90%   | 5%      | 
+|Überarbeitung Rest-Modell      | 33%        | 33%   | 33%     |
+|Usecase erarbeiten             | 10%        | 20%   | 70%     | 
+|Implementierung                | 80%        | 10%   | 10%     | 
+|Deployment und Testen          | 70%        | 15%   | 15%     | 
+|Fazit/Feedback                 | 10%        | 70%   | 20%     | 
 
 
-[Überarbeitung Rest-Modell](www.css.de)
+[Überarbeitung Rest-Modell](https://github.com/Ro-oR/Projekt-Waesche-Weinandy-Ortlepp/wiki/REST)
 
 [Ausarbeitung Kontakt](https://github.com/Ro-oR/Projekt-Waesche-Weinandy-Ortlepp/wiki/Anwendungslogik)
 
