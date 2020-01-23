@@ -104,6 +104,7 @@ Query: stada/v2/stations?searchstring={suchstring}
 | URI            | METHODE       |SEMANTIK                          | HTTP STATUSCODES        |
 | -------------  | ------------- |-------------                      |-------------            |
 |/stada/v2/stations?searchstring={suche} | GET | Abfrage der ID des Bahnhofs | 200, 400, 404, 500 |
+
 Beim Fahrplan ist nur das Lesen der Daten verfügbar. Es können keine Daten geändert/erstellt/ gelöscht werden. Bei der Anfrage an die externe Schnittstelle werden, **Query-Parameter** genutzt, um die angefragten Daten zu erhalten. Die Rückgabe erfolgt in JSON Format.
 
 ## HTTP Statuscodes
