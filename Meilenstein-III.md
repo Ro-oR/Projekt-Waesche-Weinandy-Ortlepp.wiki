@@ -13,6 +13,6 @@
 
 [Ausarbeitung Kontakt](https://github.com/Ro-oR/Projekt-Waesche-Weinandy-Ortlepp/wiki/Anwendungslogik)
 
-[Überarbeitung UseCase](www.css.de)
+[Anschaulicher UseCase](https://github.com/Ro-oR/Projekt-Waesche-Weinandy-Ortlepp/wiki/Anschaulicher-Use-Case)
 
 [Fazit zum Teamprojekt](www.css.de)
