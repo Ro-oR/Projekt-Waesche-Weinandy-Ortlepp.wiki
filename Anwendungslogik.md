@@ -30,7 +30,9 @@ Der Kontakt besteht zunächst einmal aus dem Ticketsucher und dem Ticketinhaber.
 **4. Mitfahrer und Ticketinhaber kontaktieren sich außerhalb des Systems und vereinbaren alles weitere.** _Eine Weiterentwicklung für ITY wäre ein implementierter Messaging-Service, wie bei den Schnittstellen angedeutet. Da wir aber schon ordentlich Arbeit und Schwierigkeiten mit der aktuellen Umsetzung hatten, haben wir dies weggelassen._
 
 
-### Schnittstellen 
+***
+
+# Schnittstellen 
 
 1. Kontakt: Interne Server-Schnittstelle _(Umsetzung in Arbeit)_
 
