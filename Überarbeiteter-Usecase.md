@@ -8,4 +8,4 @@ Ein konkretes Anwendungsbeispiel wird in dieser Grafik illustriert:
  
 ![Usecase ITY](https://github.com/Ro-oR/Projekt-Waesche-Weinandy-Ortlepp/blob/master/I'm%20Taking%20You/Content/Usecase%20ITY.jpg)
 
-Es handelt sich hier um die Suche nach einer bestimmten Fahrstrecke zu einer bestimmten Uhrzeit. 
+Es handelt sich hier um die Suche nach einer bestimmten Fahrstrecke zu einer bestimmten Uhrzeit, also ein Mitfahrerticket. Wird die abstrahierte [Anwendungslogik](https://github.com/Ro-oR/Projekt-Waesche-Weinandy-Ortlepp/blob/master/I'm%20Taking%20You/Content/Anwendungsfall.jpeg) hinzugezogen, kommt der Usecase des Übergabetickets  hinzu. 
