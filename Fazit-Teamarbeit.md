@@ -1,0 +1,11 @@
+Fazit
+---
+Generell ist zu sagen, dass unser Team sehr gut funktioniert hat. Dies ist einerseits begründet darin, dass wir bereits in anderen Projekten zusammen gearbeitet haben. Dadurch waren uns im Vorhinein die Stärken und Schwächen der jeweils anderen bekannt und wir konnten dies zu unserem Vorteil nutzen und vor allem in der Anfangsphase sehr effizient arbeiten.
+Neu hinzu kamen in diesem Projekt die Arbeit mit Git und Github, eine neue Programmiersprache und eine neue Art der Herangehensweise an ein Projekt:
+* Git/Github: Mit Github hatten wir so unsere Schwierigkeiten. Die Art und Weise wie Github funktioniert, war uns völlig neu und ist auch bis jetzt noch nicht richtig in unseren Workflow integriert. Es hat sicherlich seine Vorteile bezüglich der Versionsverfolgung des Codes. Aber die sehr eigene Art in Github zu Arbeiten war mehr hinderlich als hilfreich.
+* Programmiersprache: Die Sprache Javascript war für uns alle neu. Durch die Erfahrung aus anderen Modulen war die Einarbeitung allerdings recht einfach.
+* Herangehensweise:
+1.  Meilensteine: Die Abgabetermine über das Semester verteilt, waren sehr ungewohnt, da wir uns mit den zu erstellenden Videos vor eine neue Herausforderung gestellt sahen. Wie wir die zeitliche Begrenzung von 3 Minuten pro Person einhalten sollten, wurde teilweise sehr schwierig weil die Anforderungen an die Videos sehr viel Inhalt forderten. Somit sollten Viele Informationen in wenig Zeit.
+2. Workshop: Die Workshops waren insofern praktisch, weil man sich mit anderen Gruppen austauschen konnte. Grade in den ersten Wochen konnten wir unsere Ideen und ersten Ergebnisse zeigen und Feedback einholen. Das hat uns sehr geholfen. Es war allerdings manchmal sehr schwierig dem Betreuer explizite Fragen zu stellen, da dieser für 6-7 Gruppen gleichzeitig zuständig war. Wir warteten somit manchmal sehr lange bis wir die Chance bekamen eine Frage zu stellen.
+---
+Insgesamt hat die Arbeit an dem Projekt aber sehr gut funktioniert und wir haben einen funktionierende Service erstellt.
