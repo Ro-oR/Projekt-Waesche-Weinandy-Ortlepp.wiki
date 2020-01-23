@@ -98,9 +98,12 @@ Query: stada/v2/stations?searchstring={suchstring}
 
 | URI            | METHODE       |SEMANTIK                          | HTTP STATUSCODES        |
 | -------------  | ------------- |-------------                      |-------------            |
-|/Ttimetable     | GET           | Informationen zu allen Fahrplänen | 200,  404, 500       |
-|/Timetable/{id} | GET           | Informationen einem best. Fahrplan| 200, 404, 500      |
+|/timetables/v1/plan/{bahnhofsID}/{datum}/{stunde}     | GET           | Informationen zu den Fahrplänen eines Bahnhofs | 200, 400, 404, 410   |
 
+### Bahnhöfe
+| URI            | METHODE       |SEMANTIK                          | HTTP STATUSCODES        |
+| -------------  | ------------- |-------------                      |-------------            |
+|/stada/v2/stations?searchstring={suche} | GET | Abfrage der ID des Bahnhofs | 200, 400, 404, 500 |
 Beim Fahrplan ist nur das Lesen der Daten verfügbar. Es können keine Daten geändert/erstellt/ gelöscht werden. Bei der Anfrage an die externe Schnittstelle werden, **Query-Parameter** genutzt, um die angefragten Daten zu erhalten. Die Rückgabe erfolgt in JSON Format.
 
 ## HTTP Statuscodes
@@ -110,9 +113,12 @@ Die Antwort eines Webservices, der nach den REST Prinzipien gestaltet ist, beinh
 |Code |Bezeichnung           | Erklärung                                           |
 | --- | -----------          |-------------                                        |
 |200  | OK                   | Erfolgreiche Anfrage.                               | 
-|201  |CREATED               | Eine neue Ressource wurde erschaffen.               | 
-|404  |NOT FOUND             | Angeforderten Daten auf dem Server nicht gefunden.  | 
-|500  |INTERNAL SERVER ERROR | Unerwarteter Serverfehler.                          |    
+|201  |Created| Eine neue Ressource wurde erschaffen.               |
+|400  |Bad Request   | Syntax Fehler |
+|401 |Unauthorized | Ungültiges Token |
+|404  |Not Found           | Angeforderten Daten auf dem Server nicht gefunden.  |
+|410 |Gone | Resource nicht mehr verfügbar oder gelöscht
+|500  |Internal Server Error | Unerwarteter Serverfehler.                          |    
 
 
 ## Synchronität vs. Asynchronität
