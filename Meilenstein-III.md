@@ -3,6 +3,7 @@
 | Aufgabe                       | Philipp    |Robin  |  Maura  |
 | -------------                 | ---------- |-------|-----    |
 |Überarbeitung Rest-Modell      | 33%        | 33%   | 33%     |
+|Ausarbeitung Kontakt           | 30%        | 35%   | 35%     |
 |Usecase erarbeiten             | 10%        | 20%   | 70%     | 
 |Implementierung                | 80%        | 10%   | 10%     | 
 |Deployment und Testen          | 70%        | 15%   | 15%     | 
@@ -15,4 +16,4 @@
 
 [Anschaulicher UseCase](https://github.com/Ro-oR/Projekt-Waesche-Weinandy-Ortlepp/wiki/Anschaulicher-Use-Case)
 
-[Fazit zum Teamprojekt](www.css.de)
+[Fazit zum Teamprojekt](https://github.com/Ro-oR/Projekt-Waesche-Weinandy-Ortlepp/wiki/Fazit-Teamarbeit)
