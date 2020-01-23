@@ -31,10 +31,11 @@ Nutzer A bietet Sonntagsabends um 18:00 eine Fahrt von Bonn HBF nach Köln HBF a
 4. Systembenachrichtigungschnittstelle: Lösung mittels Cloud 2 Device / Push Notification Service 
 
 
+
 ### Ausarbeitung der Domänenentität Kontakt
 
 Der Kontakt besteht zunächst einmal aus dem Ticketsucher und dem Ticketinhaber. Diese beiden kommen über die Anfrage nach einem Ticket zusammen. Dies kann entweder das Angebot eines Übergabetickets der aber ein Mitfahrticket sein. Beim Übergabeticket wird nach einem bestimmten Zeitraum und einer lokalen Einschränkung gesucht. Das Mitfahrticket wird für eine exakte Strecke und Uhrzeit bereitgestellt. Stimmen jetzt die Anfrage und das Angebot nach einer Ticketform überein, passiert folgendes: 
-1. Beide Benutzer stellen eine Anfrage zur Aktualisierung an das System. 
-2. Die Antwort ist, dass ein Reisepartner gefunden wurden. 
-3. Das System stellt die jeweiligen Kotaktdaten des anderen Person zur Verfügung. _Hier kann jeder selbst entscheiden, was er angeben möchte, eine Kontaktmöglichkeit ist jedoch Pflicht. Beispiele sind die Telefonnummer oder eine Email-Adresse._
-4. Mitfahrer und Ticketinhaber kontaktieren sich außerhalb des Systems und vereinbaren alles weitere. _Eine Weiterentwicklung für ITY wäre ein implementierter Messaging-Service, wie bei den Schnittstellen angedeutet. Da wir aber schon ordentlich Arbeit und Schwierigkeiten mit der aktuellen Umsetzung hatten, haben wir dies weggelassen._
+**1. Beide Benutzer stellen eine Anfrage zur Aktualisierung an das System. **
+**2. Die Antwort ist, dass ein Reisepartner gefunden wurden. **
+**3. Das System stellt die jeweiligen Kotaktdaten des anderen Person zur Verfügung.** _Hier kann jeder selbst entscheiden, was er angeben möchte, eine Kontaktmöglichkeit ist jedoch Pflicht. Beispiele sind die Telefonnummer oder eine Email-Adresse._
+**4. Mitfahrer und Ticketinhaber kontaktieren sich außerhalb des Systems und vereinbaren alles weitere.** _Eine Weiterentwicklung für ITY wäre ein implementierter Messaging-Service, wie bei den Schnittstellen angedeutet. Da wir aber schon ordentlich Arbeit und Schwierigkeiten mit der aktuellen Umsetzung hatten, haben wir dies weggelassen._
