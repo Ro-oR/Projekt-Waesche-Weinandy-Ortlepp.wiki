@@ -83,25 +83,14 @@ Pfad: stada/v2/stations <br>
 Query: stada/v2/stations?searchstring={suchstring}
 
 ## REST-Tabellen
-### Nutzer: 
 
-| URI           | METHODE       |SEMANTIK                          | HTTP STATUSCODES        |
-| ------------- | ------------- |-------------                     |-------------            |
-|/User          | GET           | Informationen von allen Nutzern  | 200,404, 500       |
-|/User/{id}     | GET           | Informationen eines best. Nutzers| 200, 404, 500      |
-|/User          | POST          | Fügt neuen Nutzer hinzu          | 200, 201, 500       |
-|/User/{id}     | PUT           | Aktualisiert die Nutzerdaten     | 200,  500 |
-|/User/{id}     | DELETE        | Entfernt einen Nutzer            | 200,404,  500       |
-
-### Ticket: 
-
-| URI           | METHODE       |SEMANTIK                          | HTTP STATUSCODES        |
-| ------------- | ------------- |-------------                     |-------------            |
-|/Ticket        | GET           | Informationen von allen Tickets  | 200, 404, 500       |
-|/Ticket/{id}   | GET           | Informationen eines best. Tickets| 200, 404, 500      |
-|/Ticket        | POST          | Fügt neues Ticket hinzu          | 200, 201, 500       |
-|/Ticket/{id}   | PUT           | Aktualisiert die Ticketdaten     | 200, 404,  500 |
-|/Ticket/{id}   | DELETE        | Entfernt ein Ticket              | 200,404, 500       |
+| URI                                       | METHODE       |SEMANTIK                                               | HTTP STATUSCODES  |
+| -------------                             | ------------- |-------------                                          |-------------      |
+|/angebote/{id}                             | GET           | Abfrage ob Parnter zu den Angeboten gefunden wurden   | 200, 404, 500     |
+|/suchen/{id}                               | GET           | Abfrage ob Parnter zu den Suchen gefunden wurden      | 200, 404, 500     |
+|/createUser/{name}/{kontakt}               | POST          | Fügt neuen Nutzer hinzu                               | 200, 201, 500     |
+|/angebot/{id}/{start}/{ziel}/{datum}/{std} | POST          | Erstellt ein neues Angebot                            | 200, 500          |
+|/suche/{id}/{start}/{ziel}/{datum}/{std}   | POST          | Erstellt eine neue Suche                              | 200, 404, 500     |
 
 
 ## Externe API
