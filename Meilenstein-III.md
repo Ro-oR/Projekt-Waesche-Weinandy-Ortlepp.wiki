@@ -9,6 +9,7 @@
 |Deployment und Testen          | 70%        | 15%   | 15%     | 
 |Fazit/Feedback                 | 10%        | 70%   | 20%     | 
 
+Dienst ist zur Zeit unter "waeschephil.no-ip.biz:3000" deployed
 
 [Überarbeitung Rest-Modell](https://github.com/Ro-oR/Projekt-Waesche-Weinandy-Ortlepp/wiki/REST)
 
