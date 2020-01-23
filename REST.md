@@ -89,8 +89,8 @@ Query: stada/v2/stations?searchstring={suchstring}
 |/angebote/{id}                             | GET           | Abfrage ob Parnter zu den Angeboten gefunden wurden   | 200, 404, 500     |
 |/suchen/{id}                               | GET           | Abfrage ob Parnter zu den Suchen gefunden wurden      | 200, 404, 500     |
 |/createUser/{name}/{kontakt}               | POST          | Fügt neuen Nutzer hinzu                               | 200, 201, 500     |
-|/angebot/{id}/{start}/{ziel}/{datum}/{std} | POST          | Erstellt ein neues Angebot                            | 200, 500          |
-|/suche/{id}/{start}/{ziel}/{datum}/{std}   | POST          | Erstellt eine neue Suche                              | 200, 404, 500     |
+|/angebot/{id}/{start}/{ziel}/{datum}/{std} | POST          | Erstellt ein neues Angebot                            | 200, 400, 401, 404, 410, 500          |
+|/suche/{id}/{start}/{ziel}/{datum}/{std}   | POST          | Erstellt eine neue Suche                              | 200, 400, 401, 404, 410,, 500     |
 
 
 ## Externe API
